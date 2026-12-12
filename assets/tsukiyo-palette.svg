@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 232" role="img" aria-labelledby="title desc">
+  <title id="title">Tsukiyo color palette</title>
+  <desc id="desc">Ten palette swatches with their names and hex values.</desc>
+  <g font-family="system-ui, sans-serif">
+    <g transform="translate(4 4)">
+      <rect width="192" height="108" rx="9" fill="#0D1425" stroke="#394465"/>
+      <rect x="8" y="8" width="176" height="43" rx="5" fill="#080D19" stroke="#8292AE"/>
+      <text x="12" y="74" font-size="16" font-weight="600" fill="#E3E6EE">Deep night</text>
+      <text x="12" y="95" font-size="14" font-family="monospace" fill="#C5B5E8">#080D19</text>
+    </g>
+    <g transform="translate(204 4)">
+      <rect width="192" height="108" rx="9" fill="#0D1425" stroke="#394465"/>
+      <rect x="8" y="8" width="176" height="43" rx="5" fill="#0A101E" stroke="#8292AE"/>
+      <text x="12" y="74" font-size="16" font-weight="600" fill="#E3E6EE">Dark background</text>
+      <text x="12" y="95" font-size="14" font-family="monospace" fill="#C5B5E8">#0A101E</text>
+    </g>
+    <g transform="translate(404 4)">
+      <rect width="192" height="108" rx="9" fill="#0D1425" stroke="#394465"/>
+      <rect x="8" y="8" width="176" height="43" rx="5" fill="#0D1425" stroke="#8292AE"/>
+      <text x="12" y="74" font-size="16" font-weight="600" fill="#E3E6EE">Midnight navy</text>
+      <text x="12" y="95" font-size="14" font-family="monospace" fill="#C5B5E8">#0D1425</text>
+    </g>
+    <g transform="translate(604 4)">
+      <rect width="192" height="108" rx="9" fill="#0D1425" stroke="#394465"/>
+      <rect x="8" y="8" width="176" height="43" rx="5" fill="#253652" stroke="#8292AE"/>
+      <text x="12" y="74" font-size="16" font-weight="600" fill="#E3E6EE">Twilight surface</text>
+      <text x="12" y="95" font-size="14" font-family="monospace" fill="#C5B5E8">#253652</text>
+    </g>
+    <g transform="translate(804 4)">
+      <rect width="192" height="108" rx="9" fill="#0D1425" stroke="#394465"/>
+      <rect x="8" y="8" width="176" height="43" rx="5" fill="#394465" stroke="#8292AE"/>
+      <text x="12" y="74" font-size="16" font-weight="600" fill="#E3E6EE">Selection</text>
+      <text x="12" y="95" font-size="14" font-family="monospace" fill="#C5B5E8">#394465</text>
+    </g>
+    <g transform="translate(4 120)">
+      <rect width="192" height="108" rx="9" fill="#0D1425" stroke="#394465"/>
+      <rect x="8" y="8" width="176" height="43" rx="5" fill="#C5B5E8" stroke="#8292AE"/>
+      <text x="12" y="74" font-size="16" font-weight="600" fill="#E3E6EE">Lavender</text>
+      <text x="12" y="95" font-size="14" font-family="monospace" fill="#C5B5E8">#C5B5E8</text>
+    </g>
+    <g transform="translate(204 120)">
+      <rect width="192" height="108" rx="9" fill="#0D1425" stroke="#394465"/>
+      <rect x="8" y="8" width="176" height="43" rx="5" fill="#8DA5D4" stroke="#8292AE"/>
+      <text x="12" y="74" font-size="16" font-weight="600" fill="#E3E6EE">Moonlight blue</text>
+      <text x="12" y="95" font-size="14" font-family="monospace" fill="#C5B5E8">#8DA5D4</text>
+    </g>
+    <g transform="translate(404 120)">
+      <rect width="192" height="108" rx="9" fill="#0D1425" stroke="#394465"/>
+      <rect x="8" y="8" width="176" height="43" rx="5" fill="#E7ADDA" stroke="#8292AE"/>
+      <text x="12" y="74" font-size="16" font-weight="600" fill="#E3E6EE">Sakura pink</text>
+      <text x="12" y="95" font-size="14" font-family="monospace" fill="#C5B5E8">#E7ADDA</text>
+    </g>
+    <g transform="translate(604 120)">
+      <rect width="192" height="108" rx="9" fill="#0D1425" stroke="#394465"/>
+      <rect x="8" y="8" width="176" height="43" rx="5" fill="#F3D4AE" stroke="#8292AE"/>
+      <text x="12" y="74" font-size="16" font-weight="600" fill="#E3E6EE">Warm cream</text>
+      <text x="12" y="95" font-size="14" font-family="monospace" fill="#C5B5E8">#F3D4AE</text>
+    </g>
+    <g transform="translate(804 120)">
+      <rect width="192" height="108" rx="9" fill="#0D1425" stroke="#394465"/>
+      <rect x="8" y="8" width="176" height="43" rx="5" fill="#E3E6EE" stroke="#8292AE"/>
+      <text x="12" y="74" font-size="16" font-weight="600" fill="#E3E6EE">Foreground</text>
+      <text x="12" y="95" font-size="14" font-family="monospace" fill="#C5B5E8">#E3E6EE</text>
+    </g>
+  </g>
+</svg>
