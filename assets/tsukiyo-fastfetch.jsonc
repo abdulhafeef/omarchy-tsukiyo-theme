@@ -1,0 +1,75 @@
+{
+  "logo": {
+    "type": "file",
+    "source": "~/omarchy-tsukiyo-theme/assets/tsukiyo-fastfetch-compact.txt",
+    "padding": {
+      "left": 0,
+      "right": 2,
+      "top": 0
+    },
+    "color": {
+      "1": "#C5B5E8",
+      "2": "#F3D4AE"
+    }
+  },
+  "display": {
+    "brightColor": false,
+    "color": {
+      "keys": "#8DA5D4",
+      "title": "#C5B5E8",
+      "output": "#E3E6EE",
+      "separator": "#8DA5D4"
+    },
+    "key": {
+      "width": 10
+    }
+  },
+  "modules": [
+    {
+      "type": "custom",
+      "format": "{#bold_#C5B5E8}TSUKIYO  月夜{#}"
+    },
+    {
+      "type": "os",
+      "key": "OS"
+    },
+    {
+      "type": "kernel",
+      "key": "Kernel"
+    },
+    {
+      "type": "wm",
+      "key": "Desktop",
+      "format": "{pretty-name} {version}"
+    },
+    {
+      "type": "terminal",
+      "key": "Terminal"
+    },
+    {
+      "type": "cpu",
+      "key": "CPU",
+      "format": "{name}"
+    },
+    {
+      "type": "memory",
+      "key": "Memory",
+      "format": "{used} / {total}"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "{#bold_#C5B5E8}Terminal palette{#}"
+    },
+    {
+      "type": "colors",
+      "block": {
+        "range": [
+          0,
+          15
+        ],
+        "width": 2
+      }
+    }
+  ]
+}

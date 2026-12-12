@@ -1,0 +1,114 @@
+{
+  "logo": {
+    "type": "sixel",
+    "source": "~/omarchy-tsukiyo-theme/assets/tsukiyo-fastfetch-moon.png",
+    "padding": {
+      "left": 1,
+      "right": 4,
+      "top": 1
+    },
+    "width": 24,
+    "preserveAspectRatio": true
+  },
+  "display": {
+    "brightColor": false,
+    "color": {
+      "keys": "#8DA5D4",
+      "title": "#C5B5E8",
+      "output": "#E3E6EE",
+      "separator": "#8DA5D4"
+    },
+    "key": {
+      "width": 12
+    }
+  },
+  "modules": [
+    {
+      "type": "custom",
+      "format": "{#bold_#C5B5E8}TSUKIYO  月夜{#}"
+    },
+    {
+      "type": "custom",
+      "format": "Where moonlight meets minimalism."
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "{#bold_#C5B5E8}System{#}"
+    },
+    {
+      "type": "os",
+      "key": "OS"
+    },
+    {
+      "type": "kernel",
+      "key": "Kernel"
+    },
+    {
+      "type": "wm",
+      "key": "Desktop",
+      "format": "{pretty-name} {version}"
+    },
+    {
+      "type": "terminal",
+      "key": "Terminal"
+    },
+    {
+      "type": "shell",
+      "key": "Shell"
+    },
+    {
+      "type": "uptime",
+      "key": "Uptime"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "{#bold_#C5B5E8}Hardware{#}"
+    },
+    {
+      "type": "cpu",
+      "key": "CPU",
+      "format": "{name}"
+    },
+    {
+      "type": "gpu",
+      "key": "Graphics",
+      "format": "{name}"
+    },
+    {
+      "type": "display",
+      "key": "Display"
+    },
+    {
+      "type": "memory",
+      "key": "Memory",
+      "format": "{used} / {total}"
+    },
+    {
+      "type": "disk",
+      "key": "Root disk",
+      "folders": "/",
+      "format": "{size-used} / {size-total}"
+    },
+    {
+      "type": "battery",
+      "key": "Battery"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "{#bold_#C5B5E8}Terminal palette{#}"
+    },
+    {
+      "type": "colors",
+      "block": {
+        "range": [
+          0,
+          15
+        ],
+        "width": 2
+      }
+    }
+  ]
+}

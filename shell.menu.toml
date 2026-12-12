@@ -1,0 +1,16 @@
+[menu]
+# The native app grid and the other menu routes share this section.
+background = "#0D1425"
+background-alpha = 0.98
+text = "#E3E6EE"
+border = "hyprland.active-border"
+border-alpha = 0.7
+border-width = 1
+scrim = "#0D1425"
+scrim-alpha = 0.5
+selected-background = "#394465"
+selected-background-alpha = 1.0
+selected-text = "#C5B5E8"
+selected-border = "hyprland.active-border"
+selected-border-alpha = 0.84
+selected-border-width = 1
