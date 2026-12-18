@@ -1,44 +1,79 @@
+<p align="center"><img src="assets/tsukiyo-fastfetch-moon.png" width="56" alt=""></p>
 <h1 align="center">Tsukiyo (月夜)</h1>
-
 <p align="center"><em>Where moonlight meets minimalism.</em></p>
 
-<p align="center">A cinematic dark theme for Omarchy, with midnight-navy surfaces, lavender accents, and five painterly nightscapes.</p>
+<p align="center">
+  <a href="https://themes.omarchy.org/themes/tsukiyo">Omarchy Marketplace</a> ·
+  <a href="#installation">Install</a> ·
+  <a href="#desktop-screenshots">Desktop</a> ·
+  <a href="#wallpapers">Wallpapers</a>
+</p>
 
-![Tsukiyo developer workspace with Foot, Fastfetch, and the palette open in Neovim](preview.png)
+![A boy watches a train cross the city beneath the Tsukiyo terminal, launcher and editor](preview.png)
 
-**Install Tsukiyo on Omarchy**
+<p align="center"><strong>Neo Midnight</strong> · Marketplace showcase mockup</p>
+
+Tsukiyo is a dark theme for Omarchy. Lavender outlines mark the active window against midnight blue, while soft white text and warm cream highlights carry through to the terminal.
+
+## Installation
+
+The Git install includes the Shell styles and optional Fastfetch profiles. Back up any local changes first. Omarchy replaces an existing `tsukiyo` installation, applies the theme immediately and may retint the splash, login screen and browser.
 
 ```bash
 omarchy theme install https://github.com/abdulhafeef/omarchy-tsukiyo-theme.git
 ```
 
-## Desktop showcase
+The [marketplace install by name](https://github.com/omacom/omarchy-theme-registry) uses a smaller file set. For the city scene shown above, choose **Neo Midnight** after installation. **The Forgotten Forest** comes first in the wallpaper rotation.
 
-![Tsukiyo desktop with a moonlit forest, native bar, and Papercraft dock](screenshots/desktop.png)
+<details>
+<summary>Use an existing checkout or switch back</summary>
 
-*The clean desktop pairs painterly scenery with a quiet bar and pastel dock icons.*
+If you keep a checkout at `~/omarchy-tsukiyo-theme`, you can link it instead of installing a second copy. Use this only when the destination is free.
 
-![Omarchy's native application launcher styled with Tsukiyo and the Papercraft icon set](screenshots/launcher.png)
+```bash
+mkdir -p "$HOME/.config/omarchy/themes"
+ln -sT -- "$HOME/omarchy-tsukiyo-theme" "$HOME/.config/omarchy/themes/tsukiyo"
+omarchy theme switcher
+```
 
-*The native app grid uses a navy surface, a lavender outline, and palette-tinted Papercraft icons.*
+Choose **Tsukiyo** in the selector. If the link already exists, run only `omarchy theme switcher`.
+
+To switch back, select your previous theme. You can restore a specific image with `omarchy theme bg set "/path/to/wallpaper.png"`. After switching away, remove the link you created with `unlink "$HOME/.config/omarchy/themes/tsukiyo"`.
+
+</details>
 
 ## Features
 
-- **Midnight-navy surfaces and lavender borders** across the native Shell and Hyprland desktop.
-- **Moonlight-blue and pastel icons** through palette-driven recoloring of compatible icon sets such as Papercraft.
-- **Native Omarchy integration** for Foot, Folio, Neovim, btop, and other supported apps. A full checkout also includes Shell styles for menus, the launcher, notifications, and the native session lock.
-- **Five cinematic 4K wallpapers** with a shared palette of moonlit blues, lavender, and warm highlights.
-- **Optional extras** include two Fastfetch profiles and a guide to personal desktop settings.
+- **Window focus** · Lavender active borders and muted blue inactive borders in Hyprland.
+- **Native Shell** · Matching menus, app grid, notifications and session lock in the full checkout.
+- **Apps and icons** · A shared palette for Foot, Folio, Neovim and btop, with pastel tints for compatible icon sets such as Papercraft.
+- **Five 4K wallpapers** · From a lantern-lit bamboo grove to a whale above the clouds.
 
-## Color palette
+## Palette
 
 ![Deep night #080D19, dark background #0A101E, midnight navy #0D1425, twilight surface #253652, selection #394465, lavender #C5B5E8, moonlight blue #8DA5D4, sakura pink #E7ADDA, warm cream #F3D4AE, and foreground #E3E6EE](assets/tsukiyo-palette.svg)
 
-## Wallpaper collection
+See [colors.toml](colors.toml) for the full palette, including bright terminal colors, icon tones and window borders.
 
-Each preview opens the original **3840 × 2160** PNG. The Forgotten Forest is first in the default wallpaper order.
+## Desktop screenshots
+
+![Foot with the crescent Fastfetch profile beside colors.toml in Neovim](screenshots/workspace.png)
+
+| The Silent Samurai · Bar and dock | The Forgotten Forest · App launcher |
+| :---: | :---: |
+| ![Clean desktop with the native bar above a bamboo grove and the Papercraft dock below](screenshots/desktop.png) | ![Native launcher with a lavender border and Papercraft icons](screenshots/launcher.png) |
+
+## Wallpapers
+
+Open any scene for the original **3840 × 2160 PNG**.
 
 <table>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="backgrounds/03-neo-midnight.png"><img src="backgrounds/03-neo-midnight.png" width="100%" alt="A rooftop view of the city and its elevated railway"></a><br>
+      <strong>Neo Midnight</strong>
+    </td>
+  </tr>
   <tr>
     <td align="center" width="50%">
       <a href="backgrounds/01-the-forgotten-forest.png"><img src="backgrounds/01-the-forgotten-forest.png" alt="The Forgotten Forest" width="100%"></a><br>
@@ -51,74 +86,58 @@ Each preview opens the original **3840 × 2160** PNG. The Forgotten Forest is fi
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="backgrounds/03-neo-midnight.png"><img src="backgrounds/03-neo-midnight.png" alt="Neo Midnight" width="100%"></a><br>
-      <strong>Neo Midnight</strong>
-    </td>
-    <td align="center" width="50%">
       <a href="backgrounds/04-lunar-arcana.png"><img src="backgrounds/04-lunar-arcana.png" alt="Lunar Arcana" width="100%"></a><br>
       <strong>Lunar Arcana</strong>
+    </td>
+    <td align="center" width="50%">
+      <a href="backgrounds/05-ocean-of-dreams.png"><img src="backgrounds/05-ocean-of-dreams.png" alt="Ocean of Dreams" width="100%"></a><br>
+      <strong>Ocean of Dreams</strong>
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <a href="backgrounds/05-ocean-of-dreams.png"><img src="backgrounds/05-ocean-of-dreams.png" alt="Ocean of Dreams" width="50%"></a><br>
-  <strong>Ocean of Dreams</strong>
-</p>
+## Optional customization
 
-## Installation
+The [customization guide](docs/optional-customization.md) covers rounding, shadows, blur, Foot opacity, the lavender cursor and Starship accents, including how to undo each change. These are personal desktop settings.
 
-```bash
-omarchy theme install https://github.com/abdulhafeef/omarchy-tsukiyo-theme.git
-```
+<details>
+<summary>Try the crescent Fastfetch profiles</summary>
 
-This installs the full checkout and applies Tsukiyo. Omarchy replaces an existing theme with the same name and may run its usual splash, login, and browser policy retints. The marketplace's install-by-name flow uses a smaller file list. Use the Git URL or a local full checkout for Tsukiyo's Shell overrides and Fastfetch assets. [Omarchy Theme Registry](https://github.com/omacom/omarchy-theme-registry)
+The commands below use the Git install location. Both profiles show live system information and the terminal’s 16 colors. Running `fastfetch` on its own still uses your usual profile.
 
-If you already have a full checkout at `~/omarchy-tsukiyo-theme`, you can register it locally:
+**Standard** uses a crescent and star in wide Sixel terminals such as Foot.
 
 ```bash
-mkdir -p "$HOME/.config/omarchy/themes"
-ln -sT -- "$HOME/omarchy-tsukiyo-theme" "$HOME/.config/omarchy/themes/tsukiyo"
-omarchy theme switcher
+assets="$HOME/.config/omarchy/themes/tsukiyo/assets"
+fastfetch -c "$assets/tsukiyo-fastfetch-standard.jsonc" --logo "$assets/tsukiyo-fastfetch-moon.png" --pipe false
 ```
 
-Choose **Tsukiyo** in the selector. If the link already points to your checkout, open the selector directly. To roll back, select your previous theme. If needed, restore its exact image with `omarchy theme bg set <saved-wallpaper-path>`. After switching away, remove a symlink registration with `unlink "$HOME/.config/omarchy/themes/tsukiyo"`.
-
-## Custom Fastfetch
-
-<img src="assets/tsukiyo-fastfetch-moon.png" width="96" alt="Tsukiyo Fastfetch crescent and cream star">
-
-Both optional profiles show live system information and the active terminal's 16 colors. Bare `fastfetch` still opens your original profile. These commands assume a checkout at `~/omarchy-tsukiyo-theme`. For another location, update the config path and pass `--logo` with the matching image from its `assets/` directory: `tsukiyo-fastfetch-moon.png` for Standard or `tsukiyo-fastfetch-compact.txt` for Compact.
-
-**Standard** · wide terminals with Sixel support, such as Foot
+**Compact** uses a text crescent for smaller tiles.
 
 ```bash
-fastfetch -c "$HOME/omarchy-tsukiyo-theme/assets/tsukiyo-fastfetch-standard.jsonc" --pipe false
+assets="$HOME/.config/omarchy/themes/tsukiyo/assets"
+fastfetch -c "$assets/tsukiyo-fastfetch.jsonc" --logo "$assets/tsukiyo-fastfetch-compact.txt" --pipe false
 ```
 
-**Compact** · smaller tiled terminals, with a text crescent and fewer system fields
+For narrow splits, replace the logo argument with `--logo none`. The [Fastfetch guide](docs/optional-customization.md#fastfetch-crescent) includes a wide text fallback and standalone checkout paths.
 
-```bash
-fastfetch -c "$HOME/omarchy-tsukiyo-theme/assets/tsukiyo-fastfetch.jsonc" --pipe false
-```
+</details>
 
-Append `--logo none` in very narrow splits. The [customization guide](docs/optional-customization.md#fastfetch-crescent) also has a wide text fallback.
+<details>
+<summary>Experimental lock-screen prototype</summary>
 
-## Experimental branded lock screen
+Tsukiyo uses Omarchy’s native session lock. This separate branded mockup has no authentication and is excluded from the standard theme.
 
-> **Experimental lock-screen prototype. This branded preview is not included in the standard Tsukiyo theme and is not an authenticated production lock screen.**
+![Experimental prototype with a crescent and a non-interactive password panel](screenshots/experimental-lockscreen-prototype.png)
 
-![Experimental Tsukiyo lock-screen prototype with a crescent, tagline, and non-interactive password panel](screenshots/experimental-lockscreen-prototype.png)
+</details>
 
-## Compatibility and optional customization
-
-Tsukiyo was developed for **Omarchy 4.6.0-1**, **Hyprland 0.57.2-12**, and the native Quickshell Shell. Both Fastfetch profiles were tested with **Fastfetch 2.72.0** and **Foot 1.28.0**.
-
-The standard theme retains Omarchy's native session lock and uses your desktop's existing settings. Rounding, shadows, compositor blur, Foot opacity, the lavender cursor, and Starship accents are personal preferences. The [optional customization guide](docs/optional-customization.md) covers setup and rollback.
+Developed for Omarchy 4.6.0-1, Hyprland 0.57.2-12 and the native Quickshell Shell. Both profiles were tested with Fastfetch 2.72.0 and Foot 1.28.0.
 
 ## Credits and licensing
 
-Tsukiyo by **abdulhafeef**. The five wallpapers were generated using ChatGPT image generation and curated for the theme.
+**Tsukiyo** by **abdulhafeef**. The [MIT license](LICENSE) covers only the theme configuration and documentation.
 
-- Theme configuration and documentation use the [MIT license](LICENSE).
-- The five wallpapers use [CC BY 4.0](docs/artwork-license.md) to the extent abdulhafeef holds the necessary rights.
+**Wallpapers** by **abdulhafeef**, generated with ChatGPT and curated for Tsukiyo. The five originals in [backgrounds/](backgrounds/) are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent abdulhafeef holds the necessary rights. MIT does not cover them.
+
+See the [artwork notice](docs/artwork-license.md) for attribution and reuse terms. The wallpaper license excludes the crescent logo, screenshots and showcase mockup as a whole.
